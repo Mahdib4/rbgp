@@ -175,6 +175,83 @@
    "meanBefore": 0.373,
    "target": 0.42,
    "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Asphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 12.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.301,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_RunOff",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.208,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_RunOffStripe",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 6.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.35,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_SausageKerb",
+   "mode": "detail",
+   "tint": 0.739,
+   "detailTiling": 4.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.568,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Gravel",
+   "mode": "detail",
+   "tint": 0.729,
+   "detailTiling": 6.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.576,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_StreetAsphalt",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.391,
+   "target": 0.42,
+   "solid": false
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_PitLane",
+   "mode": "detail",
+   "tint": 1.0,
+   "detailTiling": 8.0,
+   "normalStrength": 0.42,
+   "meanBefore": 0.373,
+   "target": 0.42,
+   "solid": false
   }
  ]
 }

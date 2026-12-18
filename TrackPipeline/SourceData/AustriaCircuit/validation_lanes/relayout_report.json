@@ -1,0 +1,156 @@
+[
+ {
+  "name": "AustriaCircuit",
+  "mode": "mesh",
+  "log": [
+   "zone range 188..761 m (574 m), 1014 of 1028 box positions valid",
+   "12 boxes at the floor: loss 26.1 s (target 20.5, zone 282 m); 8 boxes: 24.1 s: 8 boxes",
+   "queue spot 6.5 m back: ideal queue sweeps 0.14 m, driven -",
+   "queue spot 6.0 m back: ideal queue sweeps 0.20 m, driven -"
+  ],
+  "fails": [],
+  "errors": [],
+  "sweep_errors": [],
+  "before": {
+   "length": 1029.0901822001044,
+   "zone": 489.58149261355,
+   "entry_road": 269.76432642048684,
+   "exit_road": 269.7443631660676,
+   "boxes": 12,
+   "pitch": 19.999999999999996,
+   "queue": false,
+   "queue_back": 6.5,
+   "cross": [
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006
+   ],
+   "est": 30.45096400128186,
+   "lane": 49.139024759199515,
+   "ref": 18.688060757917654,
+   "target": 20.5,
+   "v_split": 46.6188140928553,
+   "t_entry": 8.87411597427588,
+   "t_exit": 10.333295154030562,
+   "road_rmin": 8.927612983605721,
+   "sweeps": {
+    "out_stat": 2.102,
+    "queue_in": 0.318,
+    "out_queue": 0.882,
+    "box_in": 1.804,
+    "queue_box": 0.891
+   },
+   "ribbons_now": [],
+   "ribbons_fixed": [],
+   "measured": null,
+   "curves": {
+    "r_out": 17.018,
+    "r_in": 9.806,
+    "r_qin": 99.0,
+    "g_out": 1.718,
+    "g_in": 1.63,
+    "g_out_q": 99.0,
+    "g_qin": 99.0
+   },
+   "waiver": 0.0,
+   "est_cap10": 31.622577856158614
+  },
+  "after": {
+   "length": 1029.0901822001044,
+   "zone": 201.8267377094484,
+   "entry_road": 187.8333591859455,
+   "exit_road": 639.4300853047105,
+   "boxes": 8,
+   "pitch": 19.999999999999996,
+   "queue": false,
+   "queue_back": 6.5,
+   "cross": [
+    0.0072,
+    0.0063,
+    0.0056,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006
+   ],
+   "est": 23.868701736425386,
+   "lane": 42.55676249434304,
+   "ref": 18.688060757917654,
+   "target": 20.5,
+   "v_split": 46.6188140928553,
+   "t_entry": 6.528632570140011,
+   "t_exit": 19.447172311458328,
+   "road_rmin": 8.927612983605721,
+   "sweeps": {
+    "out_stat": 1.607,
+    "queue_in": 0.769,
+    "out_queue": 0.144,
+    "box_in": 1.965,
+    "queue_box": 0.621
+   },
+   "ribbons_now": [
+    [
+     "surface 0",
+     0,
+     0.0,
+     false
+    ]
+   ],
+   "ribbons_fixed": [
+    [
+     "surface 0",
+     0,
+     0.0,
+     false
+    ]
+   ],
+   "measured": null,
+   "curves": {
+    "r_out": 9.561,
+    "r_in": 15.819,
+    "r_qin": 99.0,
+    "g_out": 1.065,
+    "g_in": 1.887,
+    "g_out_q": 99.0,
+    "g_qin": 99.0
+   },
+   "waiver": 0.0
+  },
+  "info": {
+   "pitch": 19.999999999999996,
+   "count": 8,
+   "queue": true,
+   "loss": 24.062962703535547,
+   "floor": true,
+   "eight_for_loss": true,
+   "min_gap": 19.99999999999997,
+   "even": true,
+   "lateral": [
+    4.0,
+    4.2
+   ],
+   "t_ref": 18.688060757917654,
+   "ref_measured": false,
+   "zone": 201.8267377094484,
+   "zone_range": [
+    187.8333591859455,
+    761.3439854435233
+   ],
+   "worst_cross": 0.007168746840011675,
+   "r_min": 9.561,
+   "g_min": 1.065,
+   "why": "; 8 boxes: 12 boxes stay more than 1.5 s over the loss target"
+  },
+  "written": true
+ }
+]

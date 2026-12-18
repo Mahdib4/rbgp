@@ -29,6 +29,16 @@
     0.21,
     0.19
    ]
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "lapLength": 4297.9,
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ]
   }
  ],
  "entries": [
@@ -626,6 +636,224 @@
    ],
    "normal": "SpaCircuit_armco_normal.png",
    "mask": "SpaCircuit_armco_mask.png",
+   "baseTileV": 1.0,
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "normalScale": 1.0,
+   "grimeAmount": 0.28,
+   "grimeTile": 3.7,
+   "kerbRubber": 0.0
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Asphalt",
+   "kind": "lap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_RunOff",
+   "kind": "nolap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_RunOffStripe",
+   "kind": "nolap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_SausageKerb",
+   "kind": "nolap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_StreetAsphalt",
+   "kind": "nolap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_PitLane",
+   "kind": "nolap",
+   "gain": 0.98,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "smoothness": 0.22,
+   "microNormal": 0.9,
+   "microTile": 2.0,
+   "microTile2": 7.34,
+   "midTile": 6.0,
+   "midAlbedo": 0.35,
+   "rubberDark": 0.62,
+   "dustAmount": 0.38,
+   "marbleDark": 0.58,
+   "patchDark": 0.16,
+   "seamDark": 0.48,
+   "paintWear": 0.35
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Kerb",
+   "kind": "kerb",
+   "gain": 1.0,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "normal": "AustriaCircuit_kerb_normal.png",
+   "mask": "AustriaCircuit_kerb_mask.png",
+   "baseTileV": 1.0,
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "normalScale": 1.0,
+   "grimeAmount": 0.28,
+   "grimeTile": 3.7,
+   "kerbRubber": 0.55
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_ConcreteBarrier",
+   "kind": "wall",
+   "gain": 1.0,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "normal": "AustriaCircuit_wall_normal.png",
+   "mask": "AustriaCircuit_wall_mask.png",
+   "baseTileV": 1.0,
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "normalScale": 1.0,
+   "grimeAmount": 0.28,
+   "grimeTile": 3.7,
+   "kerbRubber": 0.0
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Tyres",
+   "kind": "foam",
+   "gain": 1.0,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "normal": "AustriaCircuit_foam_normal.png",
+   "mask": "AustriaCircuit_foam_mask.png",
+   "baseTileV": 1.0,
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "normalScale": 1.0,
+   "grimeAmount": 0.28,
+   "grimeTile": 3.7,
+   "kerbRubber": 0.0
+  },
+  {
+   "circuit": "AustriaCircuit",
+   "material": "Austria_Armco",
+   "kind": "armco",
+   "gain": 1.0,
+   "dustColor": [
+    0.235,
+    0.22,
+    0.195
+   ],
+   "normal": "AustriaCircuit_armco_normal.png",
+   "mask": "AustriaCircuit_armco_mask.png",
    "baseTileV": 1.0,
    "smoothness": 0.25,
    "metallic": 0.0,

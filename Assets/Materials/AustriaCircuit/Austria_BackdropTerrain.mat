@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Austria_BackdropTerrain
+  m_Shader: {fileID: 4800000, guid: fe00eeaf42eada044bdd2a4e04e70fb1, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 37b41fd2630ed1a4f99a82930b8b37ac, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMap:
+        m_Texture: {fileID: 2800000, guid: 18b509576ff06bb4d86fcd769540f988, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DetailStrength: 0.65
+    - _FlatBase: 0
+    - _RockAmount: 0.56
+    - _ScrubAmount: 0.68
+    - _VertexTint: 0.9
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DetailSize: {r: 24, g: 150, b: 800, a: 0}
+    - _RockColor: {r: 0.36, g: 0.36, b: 0.35, a: 1}
+    - _ScrubColor: {r: 0.12, g: 0.24, b: 0.11, a: 1}
+    - _SlopeRange: {r: 0.1, g: 0.38, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
